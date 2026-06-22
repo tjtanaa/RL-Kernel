@@ -1,0 +1,119 @@
+[smci355-ccs-aus-g12-06:18982] *** Process received signal ***
+[smci355-ccs-aus-g12-06:18982] Signal: Segmentation fault (11)
+[smci355-ccs-aus-g12-06:18982] Signal code: Address not mapped (1)
+[smci355-ccs-aus-g12-06:18982] Failing at address: 0x21
+[smci355-ccs-aus-g12-06:18987] *** Process received signal ***
+[smci355-ccs-aus-g12-06:18987] Signal: Segmentation fault (11)
+[smci355-ccs-aus-g12-06:18987] Signal code: Address not mapped (1)
+[smci355-ccs-aus-g12-06:18987] Failing at address: 0x21
+[smci355-ccs-aus-g12-06:18983] *** Process received signal ***
+[smci355-ccs-aus-g12-06:18983] Signal: Segmentation fault (11)
+[smci355-ccs-aus-g12-06:18983] Signal code: Address not mapped (1)
+[smci355-ccs-aus-g12-06:18983] Failing at address: 0x21
+[smci355-ccs-aus-g12-06:18984] *** Process received signal ***
+[smci355-ccs-aus-g12-06:18984] Signal: Segmentation fault (11)
+[smci355-ccs-aus-g12-06:18984] Signal code: Address not mapped (1)
+[smci355-ccs-aus-g12-06:18984] Failing at address: 0x21
+[smci355-ccs-aus-g12-06:18985] *** Process received signal ***
+[smci355-ccs-aus-g12-06:18985] Signal: Segmentation fault (11)
+[smci355-ccs-aus-g12-06:18985] Signal code: Address not mapped (1)
+[smci355-ccs-aus-g12-06:18985] Failing at address: 0x21
+[smci355-ccs-aus-g12-06:18986] *** Process received signal ***
+[smci355-ccs-aus-g12-06:18986] Signal: Segmentation fault (11)
+[smci355-ccs-aus-g12-06:18986] Signal code: Address not mapped (1)
+[smci355-ccs-aus-g12-06:18986] Failing at address: 0x21
+[smci355-ccs-aus-g12-06:18990] *** Process received signal ***
+[smci355-ccs-aus-g12-06:18990] Signal: Segmentation fault (11)
+[smci355-ccs-aus-g12-06:18990] Signal code: Address not mapped (1)
+[smci355-ccs-aus-g12-06:18990] Failing at address: 0x21
+[smci355-ccs-aus-g12-06:18981] *** Process received signal ***
+[smci355-ccs-aus-g12-06:18981] Signal: Segmentation fault (11)
+[smci355-ccs-aus-g12-06:18981] Signal code: Address not mapped (1)
+[smci355-ccs-aus-g12-06:18981] Failing at address: 0x21
+[smci355-ccs-aus-g12-06:18982] [ 0] [smci355-ccs-aus-g12-06:18987] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x756113e94520]
+[smci355-ccs-aus-g12-06:18987] [ 1] benchmarks/bench_rocshmem[0x25c8e9]
+[smci355-ccs-aus-g12-06:18987] [ 2] benchmarks/bench_rocshmem[0x25895b]
+[smci355-ccs-aus-g12-06:18987] [ 3] benchmarks/bench_rocshmem[0x25a7ec]
+[smci355-ccs-aus-g12-06:18987] [ 4] benchmarks/bench_rocshmem[0x22e92d]
+[smci355-ccs-aus-g12-06:18987] [ 5] benchmarks/bench_rocshmem[0x22c038]
+[smci355-ccs-aus-g12-06:18987] [ 6] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x756113e7bd90]
+[smci355-ccs-aus-g12-06:18987] [ 7] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x756113e7be40]
+[smci355-ccs-aus-g12-06:18987] [ 8] benchmarks/bench_rocshmem[0x22bf15]
+[smci355-ccs-aus-g12-06:18987] *** End of error message ***
+[smci355-ccs-aus-g12-06:18983] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x73601a5c4520]
+[smci355-ccs-aus-g12-06:18983] [ 1] benchmarks/bench_rocshmem[0x25c8e9]
+[smci355-ccs-aus-g12-06:18983] [ 2] benchmarks/bench_rocshmem[0x25895b]
+[smci355-ccs-aus-g12-06:18983] [ 3] benchmarks/bench_rocshmem[0x25a7ec]
+[smci355-ccs-aus-g12-06:18983] [ 4] benchmarks/bench_rocshmem[0x22e92d]
+[smci355-ccs-aus-g12-06:18983] [ 5] benchmarks/bench_rocshmem[0x22c038]
+[smci355-ccs-aus-g12-06:18983] [ 6] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x73601a5abd90]
+[smci355-ccs-aus-g12-06:18983] [ 7] [smci355-ccs-aus-g12-06:18985] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x72e55cde2520]
+[smci355-ccs-aus-g12-06:18985] [ 1] benchmarks/bench_rocshmem[0x25c8e9]
+[smci355-ccs-aus-g12-06:18985] [ 2] benchmarks/bench_rocshmem[0x25895b]
+[smci355-ccs-aus-g12-06:18985] [ 3] benchmarks/bench_rocshmem[0x25a7ec]
+[smci355-ccs-aus-g12-06:18985] [ 4] benchmarks/bench_rocshmem[0x22e92d]
+[smci355-ccs-aus-g12-06:18985] [ 5] benchmarks/bench_rocshmem[0x22c038]
+[smci355-ccs-aus-g12-06:18985] [ 6] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x72e55cdc9d90]
+[smci355-ccs-aus-g12-06:18985] [ 7] [smci355-ccs-aus-g12-06:18986] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x78e7984ba520]
+[smci355-ccs-aus-g12-06:18986] [ 1] benchmarks/bench_rocshmem[0x25c8e9]
+[smci355-ccs-aus-g12-06:18986] [ 2] benchmarks/bench_rocshmem[0x25895b]
+[smci355-ccs-aus-g12-06:18986] [ 3] benchmarks/bench_rocshmem[0x25a7ec]
+[smci355-ccs-aus-g12-06:18986] [ 4] benchmarks/bench_rocshmem[0x22e92d]
+[smci355-ccs-aus-g12-06:18986] [ 5] benchmarks/bench_rocshmem[0x22c038]
+[smci355-ccs-aus-g12-06:18986] [ 6] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fdcd774a520]
+[smci355-ccs-aus-g12-06:18982] [ 1] benchmarks/bench_rocshmem[0x25c8e9]
+[smci355-ccs-aus-g12-06:18982] [ 2] benchmarks/bench_rocshmem[0x25895b]
+[smci355-ccs-aus-g12-06:18982] [ 3] benchmarks/bench_rocshmem[0x25a7ec]
+[smci355-ccs-aus-g12-06:18982] [ 4] benchmarks/bench_rocshmem[0x22e92d]
+[smci355-ccs-aus-g12-06:18982] [ 5] benchmarks/bench_rocshmem[0x22c038]
+[smci355-ccs-aus-g12-06:18982] [ 6] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fdcd7731d90]
+[smci355-ccs-aus-g12-06:18982] [ 7] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fdcd7731e40]
+[smci355-ccs-aus-g12-06:18982] [ 8] benchmarks/bench_rocshmem[0x22bf15]
+[smci355-ccs-aus-g12-06:18982] *** End of error message ***
+[smci355-ccs-aus-g12-06:18990] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7659501af520]
+[smci355-ccs-aus-g12-06:18990] [ 1] benchmarks/bench_rocshmem[0x25c8e9]
+[smci355-ccs-aus-g12-06:18990] [ 2] benchmarks/bench_rocshmem[0x25895b]
+[smci355-ccs-aus-g12-06:18990] [ 3] benchmarks/bench_rocshmem[0x25a7ec]
+[smci355-ccs-aus-g12-06:18990] [ 4] benchmarks/bench_rocshmem[0x22e92d]
+[smci355-ccs-aus-g12-06:18990] [ 5] benchmarks/bench_rocshmem[0x22c038]
+[smci355-ccs-aus-g12-06:18990] [ 6] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x765950196d90]
+[smci355-ccs-aus-g12-06:18990] [ 7] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x765950196e40]
+[smci355-ccs-aus-g12-06:18990] [ 8] benchmarks/bench_rocshmem[0x22bf15]
+[smci355-ccs-aus-g12-06:18990] *** End of error message ***
+/lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x78e7984a1d90]
+[smci355-ccs-aus-g12-06:18986] [ 7] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x78e7984a1e40]
+[smci355-ccs-aus-g12-06:18986] [ 8] benchmarks/bench_rocshmem[0x22bf15]
+[smci355-ccs-aus-g12-06:18986] *** End of error message ***
+[smci355-ccs-aus-g12-06:18984] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x72292745b520]
+[smci355-ccs-aus-g12-06:18984] [ 1] benchmarks/bench_rocshmem[0x25c8e9]
+[smci355-ccs-aus-g12-06:18984] [ 2] benchmarks/bench_rocshmem[0x25895b]
+[smci355-ccs-aus-g12-06:18984] [ 3] benchmarks/bench_rocshmem[0x25a7ec]
+[smci355-ccs-aus-g12-06:18984] [ 4] benchmarks/bench_rocshmem[0x22e92d]
+[smci355-ccs-aus-g12-06:18984] [ 5] benchmarks/bench_rocshmem[0x22c038]
+[smci355-ccs-aus-g12-06:18984] [ 6] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x722927442d90]
+[smci355-ccs-aus-g12-06:18984] [ 7] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x73601a5abe40]
+[smci355-ccs-aus-g12-06:18983] [ 8] benchmarks/bench_rocshmem[0x22bf15]
+[smci355-ccs-aus-g12-06:18983] *** End of error message ***
+[smci355-ccs-aus-g12-06:18981] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x70a1aaea9520]
+[smci355-ccs-aus-g12-06:18981] [ 1] benchmarks/bench_rocshmem[0x25c8e9]
+[smci355-ccs-aus-g12-06:18981] [ 2] benchmarks/bench_rocshmem[0x25895b]
+[smci355-ccs-aus-g12-06:18981] [ 3] benchmarks/bench_rocshmem[0x25a7ec]
+[smci355-ccs-aus-g12-06:18981] [ 4] benchmarks/bench_rocshmem[0x22e92d]
+[smci355-ccs-aus-g12-06:18981] [ 5] benchmarks/bench_rocshmem[0x22c038]
+[smci355-ccs-aus-g12-06:18981] [ 6] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x70a1aae90d90]
+[smci355-ccs-aus-g12-06:18981] [ 7] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x72e55cdc9e40]
+[smci355-ccs-aus-g12-06:18985] [ 8] benchmarks/bench_rocshmem[0x22bf15]
+[smci355-ccs-aus-g12-06:18985] *** End of error message ***
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x722927442e40]
+[smci355-ccs-aus-g12-06:18984] [ 8] benchmarks/bench_rocshmem[0x22bf15]
+[smci355-ccs-aus-g12-06:18984] *** End of error message ***
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x70a1aae90e40]
+[smci355-ccs-aus-g12-06:18981] [ 8] benchmarks/bench_rocshmem[0x22bf15]
+[smci355-ccs-aus-g12-06:18981] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 3 with PID 0 on node smci355-ccs-aus-g12-06 exited on signal 11 (Segmentation fault).
+--------------------------------------------------------------------------
